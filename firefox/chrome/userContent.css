@@ -1,0 +1,292 @@
+@-moz-document url("about:newtab"), url("about:home"), url("about:blank") {
+  html, body {
+    background-color: #000000 !important;
+    background-image: url("math-page.png") !important;
+    background-repeat: repeat !important;
+    background-size: 1600px 900px !important;
+    background-position: 0 0;
+    animation: mathPageScroll 90s linear infinite !important;
+  }
+
+  @keyframes mathPageScroll {
+    from { background-position: 0 0; }
+    to   { background-position: -1600px 0; }
+  }
+
+  .outer-wrapper,
+  .main,
+  .base-content,
+  #root,
+  .search-wrapper,
+  .top-sites,
+  .ds-outer-wrapper-search-alignment,
+  .ds-base-content {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
+  .wallpaper,
+  .wallpaper-attribution,
+  .personalize-button,
+  .open-customization-button,
+  #newtab-wallpaper {
+    display: none !important;
+    opacity: 0 !important;
+  }
+
+  /* ---------- ASCII Math / pixel new tab theme ---------- */
+
+  :root {
+    color-scheme: dark !important;
+    --newtab-background-color: transparent !important;
+    --newtab-background-color-secondary: #0e0e0e !important;
+    --newtab-background-card: rgba(0, 0, 0, 0.78) !important;
+    --newtab-weather-background-color: rgba(0, 0, 0, 0.78) !important;
+    --newtab-text-primary-color: #f2f2f2 !important;
+    --newtab-text-secondary-color: #bdbdbd !important;
+    --newtab-contextual-text-primary-color: #f2f2f2 !important;
+    --newtab-contextual-text-secondary-color: #bdbdbd !important;
+    --newtab-primary-action-background: #ffffff !important;
+    --newtab-primary-action-background-dimmed: rgba(255, 255, 255, 0.25) !important;
+    --newtab-primary-element-text-color: #000000 !important;
+    --newtab-button-static-background: #0e0e0e !important;
+    --newtab-button-static-hover-background: rgba(255, 255, 255, 0.14) !important;
+    --newtab-button-static-active-background: rgba(255, 255, 255, 0.24) !important;
+    --newtab-element-hover-color: rgba(255, 255, 255, 0.14) !important;
+    --newtab-element-active-color: rgba(255, 255, 255, 0.24) !important;
+    --newtab-element-secondary-hover-color: rgba(255, 255, 255, 0.14) !important;
+    --newtab-element-secondary-active-color: rgba(255, 255, 255, 0.24) !important;
+    --newtab-overlay-color: rgba(0, 0, 0, 0.85) !important;
+    --border-radius-xsmall: 0px !important;
+    --border-radius-small: 0px !important;
+    --border-radius-medium: 0px !important;
+    --border-radius-large: 0px !important;
+    --border-radius-circle: 0px !important;
+    --border-color: rgba(255, 255, 255, 0.45) !important;
+    --card-border-color: rgba(255, 255, 255, 0.45) !important;
+    --card-box-shadow: none !important;
+    --box-shadow-level-3: none !important;
+    --focus-outline-color: #ffffff !important;
+    --icon-color: #ffffff !important;
+  }
+
+  /* Search bar */
+  .search-wrapper .search-inner-wrapper {
+    height: 48px !important;
+  }
+
+  .search-wrapper content-search-handoff-ui {
+    --content-search-handoff-ui-background-color: rgba(0, 0, 0, 0.78) !important;
+    --content-search-handoff-ui-color: #f2f2f2 !important;
+    --content-search-handoff-ui-fill: #ffffff !important;
+    --content-search-handoff-ui-caret-color: #ffffff !important;
+    --content-search-handoff-ui-border-width: 1px !important;
+    --content-search-handoff-ui-border-radius: 0px !important;
+    --content-search-handoff-ui-unfocused-border-color: rgba(255, 255, 255, 0.38) !important;
+    --content-search-handoff-ui-fakefocus-border-color: #ffffff !important;
+    --content-search-handoff-ui-fakefocus-box-shadow-inner: rgba(255, 255, 255, 0.18) !important;
+    --content-search-handoff-ui-fakefocus-box-shadow-outer: transparent !important;
+    --box-shadow-level-3: none !important;
+    font-family: "Departure Mono", monospace !important;
+    color: #f2f2f2 !important;
+  }
+
+  /* Top sites */
+  .top-site-outer,
+  .top-site-outer .tile,
+  .top-site-outer .tile .icon-wrapper,
+  .top-site-outer .tile .icon-wrapper.letter-fallback,
+  .top-site-outer .tile .top-site-icon,
+  .top-site-outer .rich-icon,
+  .top-site-outer .default-icon {
+    border-radius: 0px !important;
+  }
+
+  .top-site-outer .tile,
+  .top-site-outer.placeholder .tile,
+  .top-site-outer.add-button .tile {
+    background: rgba(0, 0, 0, 0.78) !important;
+    border: 1px solid rgba(255, 255, 255, 0.38) !important;
+    box-shadow: none !important;
+    transition: background-color 120ms linear, border-color 120ms linear !important;
+  }
+
+  .top-sites-list:not(.dnd-active) .top-site-outer:is(.active, :focus, :hover) {
+    background: transparent !important;
+    border-radius: 0px !important;
+  }
+
+  .top-site-outer:hover .tile,
+  .top-site-outer:focus .tile,
+  .top-sites-list:not(.dnd-active) .top-site-outer:is(.active, :focus, :hover) .tile {
+    background-color: rgba(255, 255, 255, 0.14) !important;
+    border-color: rgba(255, 255, 255, 0.7) !important;
+    box-shadow: none !important;
+  }
+
+  .top-site-outer .title {
+    color: #ffffff !important;
+    font-family: "Departure Mono", monospace !important;
+    font-size: 12px !important;
+    line-height: 1.25 !important;
+    text-shadow: 0 0 2px #000, 0 0 2px #000 !important;
+  }
+
+  .top-site-outer .title .icon,
+  .top-site-outer .title .search-topsite {
+    fill: currentColor !important;
+  }
+
+  /* Weather card */
+  .weather,
+  .weatherCard,
+  .weatherInfoLink,
+  .weatherButtonContextMenuWrapper,
+  .weatherNotAvailable,
+  .weather-forecast-widget,
+  .weather-widget {
+    font-family: "Departure Mono", monospace !important;
+  }
+
+  .weather-widget {
+    --weather-sunny-background-color: transparent !important;
+    --weather-cloudy-background-color: transparent !important;
+    --weather-rainy-background-color: transparent !important;
+    --weather-snowy-background-color: transparent !important;
+    --weather-hot-background-color: transparent !important;
+    --box-shadow-level-2: none !important;
+    background: rgba(0, 0, 0, 0.78) !important;
+    border: 1px solid rgba(255, 255, 255, 0.38) !important;
+    border-radius: 0px !important;
+    box-shadow: none !important;
+    color: #f2f2f2 !important;
+  }
+
+  .weather-widget:hover,
+  .weather-widget:focus-within {
+    background: rgba(0, 0, 0, 0.78) !important;
+    box-shadow: none !important;
+    outline: 1px solid rgba(255, 255, 255, 0.7) !important;
+    outline-offset: -1px !important;
+  }
+
+  .weather-widget .weather-icon-column {
+    background-color: transparent !important;
+    border-radius: 0px !important;
+  }
+
+  .weather-widget .weather-anchor {
+    border-radius: 0px !important;
+  }
+
+  .weather-widget .widget-title-bar .widget-title h3 {
+    color: #bdbdbd !important;
+    font-family: "Departure Mono", monospace !important;
+    font-weight: 400 !important;
+  }
+
+  .weather-widget .weather-conditions-view .weather-info-link,
+  .weather-widget .weather-info-row,
+  .weather-widget .weather-conditions-view .temperature-unit {
+    color: #ffffff !important;
+    font-family: "Departure Mono", monospace !important;
+  }
+
+  .weather-widget .weather-conditions-view .high-low-row,
+  .weather-widget .weather-info-description {
+    color: #bdbdbd !important;
+    font-family: "Departure Mono", monospace !important;
+  }
+
+  .weather-widget .weather-conditions-view .weather-icon-column .weather-icon,
+  .weather-widget .weather-icon {
+    filter: grayscale(1) brightness(1.7) contrast(1.1) !important;
+  }
+
+  .weatherCard,
+  .weatherNotAvailable {
+    background: rgba(0, 0, 0, 0.78) !important;
+    border: 1px solid rgba(255, 255, 255, 0.38) !important;
+    border-radius: 0px !important;
+    box-shadow: none !important;
+    overflow: hidden !important;
+  }
+
+  .weatherCard:hover {
+    box-shadow: none !important;
+  }
+
+  .weatherInfoLink,
+  .weatherButtonContextMenuWrapper {
+    background: transparent !important;
+    border-radius: 0px !important;
+    color: #f2f2f2 !important;
+  }
+
+  .weatherInfoLink:hover,
+  .weatherButtonContextMenuWrapper:hover {
+    background-color: rgba(255, 255, 255, 0.14) !important;
+  }
+
+  .weatherInfoLink.staticWeatherInfo:hover,
+  .weatherInfoLink.staticWeatherInfo:active {
+    background-color: transparent !important;
+  }
+
+  .weatherButtonContextMenuWrapper::after {
+    background-color: rgba(255, 255, 255, 0.22) !important;
+  }
+
+  .weatherButtonContextMenu {
+    fill: #ffffff !important;
+  }
+
+  .weatherText,
+  .weatherTextSummary,
+  .weatherCity,
+  .weatherTemperature,
+  .weatherHighLowTemps,
+  .weatherForecastRow,
+  .weatherDetailedSummaryRow {
+    color: #ffffff !important;
+    font-family: "Departure Mono", monospace !important;
+    text-shadow: 0 0 2px #000, 0 0 2px #000 !important;
+  }
+
+  .weatherCityRow,
+  .weatherCity {
+    color: #bdbdbd !important;
+  }
+
+  .weatherIcon,
+  .weather-forecast-widget .weather-icon,
+  .weather-widget .weather-icon {
+    filter: grayscale(1) brightness(1.7) contrast(1.1) !important;
+  }
+
+  .weather-forecast-widget {
+    background: rgba(0, 0, 0, 0.78) !important;
+    border: 1px solid rgba(255, 255, 255, 0.38) !important;
+    border-radius: 0px !important;
+    box-shadow: none !important;
+  }
+
+  .weather-forecast-widget .current-weather-wrapper {
+    background-color: transparent !important;
+    border-radius: 0px !important;
+  }
+
+  /* New tab context menus */
+  .context-menu {
+    background: #0e0e0e !important;
+    border: 1px solid rgba(255, 255, 255, 0.45) !important;
+    border-radius: 0px !important;
+    box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.85) !important;
+    color: #f2f2f2 !important;
+    font-family: "Departure Mono", monospace !important;
+  }
+
+  .context-menu > ul > li.separator {
+    border-block-end: 1px solid rgba(255, 255, 255, 0.22) !important;
+  }
+}

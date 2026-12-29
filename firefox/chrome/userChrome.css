@@ -1,0 +1,377 @@
+:root {
+  color-scheme: dark !important;
+  --lwt-accent-color: #000000 !important;
+  --lwt-text-color: #ffffff !important;
+  --toolbar-bgcolor: transparent !important;
+  --toolbar-color: #ffffff !important;
+  --toolbarbutton-icon-fill: #ffffff !important;
+  --tab-selected-bgcolor: rgba(0, 0, 0, 0.75) !important;
+  --tab-selected-textcolor: #ffffff !important;
+}
+
+#main-window {
+  background-color: #000000 !important;
+}
+
+#navigator-toolbox {
+  background-color: #000000 !important;
+  background-image: url("math-bar.png") !important;
+  background-repeat: repeat-x !important;
+  background-size: 1600px 100% !important;
+  background-position: 0 0;
+  animation: mathBarScroll 55s linear infinite !important;
+}
+
+@keyframes mathBarScroll {
+  from { background-position: 0 0; }
+  to   { background-position: -1600px 0; }
+}
+
+#titlebar,
+#TabsToolbar,
+#PersonalToolbar,
+#nav-bar,
+#toolbar-menubar,
+#TabsToolbar-customization-target,
+#tabbrowser-tabs,
+.tabbrowser-tab,
+.toolbarbutton-1,
+#PanelUI-button {
+  background-color: transparent !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  text-shadow: 0 0 2px #000, 0 0 2px #000 !important;
+  box-shadow: none !important;
+}
+
+.tabbrowser-tab[selected="true"] {
+  background-color: rgba(0, 0, 0, 0.78) !important;
+  border: 1px solid rgba(255, 255, 255, 0.45) !important;
+  border-radius: 0 !important;
+}
+
+.tabbrowser-tab:hover {
+  background-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+#urlbar-background,
+#searchbar {
+  background-color: rgba(0, 0, 0, 0.78) !important;
+  border: 1px solid rgba(255, 255, 255, 0.38) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+#urlbar,
+#searchbar,
+#urlbar-input,
+.searchbar-textbox {
+  color: #ffffff !important;
+  font-family: "Departure Mono", monospace !important;
+}
+
+/* ==========================================================================
+   Application menu & popup panels - ASCII Math / pixel monochrome theme
+   Matches the DMS pixelMath palette: dark surfaces, square corners,
+   Departure Mono, 1px white outlines and hard pixel shadows.
+   ========================================================================== */
+
+:root {
+  --uc-pixel-bg: #0e0e0e;
+  --uc-pixel-bg-raised: #161616;
+  --uc-pixel-bg-active: #222222;
+  --uc-pixel-fg: #f2f2f2;
+  --uc-pixel-fg-dim: #bdbdbd;
+  --uc-pixel-outline: rgba(255, 255, 255, 0.45);
+  --uc-pixel-line: rgba(255, 255, 255, 0.22);
+  --uc-pixel-hover: rgba(255, 255, 255, 0.14);
+  --uc-pixel-active: rgba(255, 255, 255, 0.24);
+  --uc-pixel-shadow: 4px 4px 0 rgba(0, 0, 0, 0.85);
+  --uc-pixel-font: "Departure Mono", monospace;
+}
+
+/* ---------- Panels (application menu, overflow, identity, etc.) ---------- */
+
+panel,
+menupopup {
+  color-scheme: dark !important;
+  font-family: var(--uc-pixel-font) !important;
+  font-size: 13px !important;
+  color: var(--uc-pixel-fg) !important;
+
+  --panel-background-color: var(--uc-pixel-bg) !important;
+  --panel-text-color: var(--uc-pixel-fg) !important;
+  --panel-border-color: var(--uc-pixel-outline) !important;
+  --panel-border-radius: 0px !important;
+  --panel-box-shadow: var(--uc-pixel-shadow) !important;
+  --panel-box-shadow-margin: 4px !important;
+  --panel-separator-color: var(--uc-pixel-line) !important;
+
+  --panel-menuitem-border-radius: 0px !important;
+
+  --menuitem-border-radius: 0px !important;
+  --menuitem-icon-fill: currentColor !important;
+
+  --text-color: var(--uc-pixel-fg) !important;
+  --text-color-deemphasized: var(--uc-pixel-fg-dim) !important;
+  --text-color-disabled: rgba(255, 255, 255, 0.35) !important;
+
+  --button-background-color: var(--uc-pixel-bg-raised) !important;
+  --button-background-color-hover: var(--uc-pixel-hover) !important;
+  --button-background-color-active: var(--uc-pixel-active) !important;
+  --button-background-color-ghost: transparent !important;
+  --button-background-color-ghost-hover: var(--uc-pixel-hover) !important;
+  --button-background-color-ghost-active: var(--uc-pixel-active) !important;
+  --button-background-color-menu: transparent !important;
+  --button-background-color-menu-hover: var(--uc-pixel-hover) !important;
+  --button-background-color-menu-active: var(--uc-pixel-active) !important;
+  --button-text-color: #ffffff !important;
+  --button-text-color-hover: #ffffff !important;
+  --button-text-color-active: #ffffff !important;
+  --button-border-radius: 0px !important;
+
+  --border-radius-xsmall: 0px !important;
+  --border-radius-small: 0px !important;
+  --border-radius-medium: 0px !important;
+  --border-radius-large: 0px !important;
+  --border-radius-xxlarge: 0px !important;
+  --border-radius-circle: 0px !important;
+
+  --color-accent-primary: #ffffff !important;
+  --color-accent-primary-hover: #bdbdbd !important;
+  --color-accent-primary-active: #ffffff !important;
+  --color-accent-primary-selected: #ffffff !important;
+  --focus-outline-color: #ffffff !important;
+
+  --input-text-background-color: var(--uc-pixel-bg-raised) !important;
+  --input-border-color: var(--uc-pixel-outline) !important;
+  --input-text-color: #ffffff !important;
+  --card-background-color: var(--uc-pixel-bg) !important;
+  --card-border-color: var(--uc-pixel-line) !important;
+  --background-color-box: var(--uc-pixel-bg) !important;
+
+  --panel-list-background-color: var(--uc-pixel-bg) !important;
+  --panel-list-border-color: var(--uc-pixel-outline) !important;
+  --panel-list-border-radius: 0px !important;
+  --panel-list-box-shadow: var(--uc-pixel-shadow) !important;
+}
+
+menupopup {
+  --panel-padding: 4px 0 !important;
+  --menuitem-padding: 5px 10px !important;
+}
+
+panel::part(content),
+menupopup::part(content) {
+  background: var(--uc-pixel-bg) !important;
+  border: 1px solid var(--uc-pixel-outline) !important;
+  border-radius: 0px !important;
+  box-shadow: var(--uc-pixel-shadow) !important;
+}
+
+/* ---------- Panel headers ---------- */
+
+.panel-header {
+  background-color: var(--uc-pixel-bg-raised) !important;
+  border-bottom: 1px solid var(--uc-pixel-line) !important;
+}
+
+.panel-header > h1,
+#appMenu-header-title,
+#fxa-menu-header-title {
+  color: #ffffff !important;
+  font-family: var(--uc-pixel-font) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+}
+
+#appMenu-header-description,
+#fxa-menu-header-description,
+.subview-subheader {
+  color: var(--uc-pixel-fg-dim) !important;
+  font-family: var(--uc-pixel-font) !important;
+}
+
+/* ---------- Separators ---------- */
+
+panel toolbarseparator,
+menupopup menuseparator {
+  color: var(--uc-pixel-line) !important;
+}
+
+panel toolbarseparator::before,
+.PanelUI-subView toolbarseparator.proton-zap::before,
+menuseparator::before {
+  border-top: 1px solid var(--uc-pixel-line) !important;
+  border-image: none !important;
+}
+
+/* ---------- Buttons and menu rows ---------- */
+
+panel .subviewbutton,
+panel .toolbarbutton-1,
+panel .toolbaritem-combined-buttons > toolbarbutton,
+panel button,
+panel .subviewradio,
+panel menulist {
+  color: var(--uc-pixel-fg) !important;
+  background-color: transparent !important;
+  border-radius: 0px !important;
+  font-family: var(--uc-pixel-font) !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
+
+panel .subviewbutton:not([disabled]):hover,
+panel .toolbarbutton-1:not([disabled]):hover,
+panel .toolbaritem-combined-buttons > toolbarbutton:not([disabled]):hover,
+panel button:not([disabled]):hover {
+  background-color: var(--uc-pixel-hover) !important;
+  color: #ffffff !important;
+}
+
+panel .subviewbutton:not([disabled]):active,
+panel .toolbarbutton-1:not([disabled]):active,
+panel .toolbaritem-combined-buttons > toolbarbutton:not([disabled]):active,
+panel button:not([disabled]):active {
+  background-color: var(--uc-pixel-active) !important;
+  color: #ffffff !important;
+}
+
+panel .subviewbutton[disabled],
+panel .toolbarbutton-1[disabled],
+panel button[disabled] {
+  color: rgba(255, 255, 255, 0.35) !important;
+  opacity: 1 !important;
+}
+
+panel .subviewbutton[shortcut]::after {
+  color: var(--uc-pixel-fg-dim) !important;
+}
+
+menu,
+menuitem {
+  color: var(--uc-pixel-fg) !important;
+  font-family: var(--uc-pixel-font) !important;
+}
+
+menuitem[_moz-menuactive]:not([disabled]),
+menu[_moz-menuactive]:not([disabled]) {
+  background-color: var(--uc-pixel-hover) !important;
+  color: #ffffff !important;
+}
+
+menuitem[disabled],
+menu[disabled] {
+  color: rgba(255, 255, 255, 0.35) !important;
+}
+
+.menu-accel {
+  color: var(--uc-pixel-fg-dim) !important;
+}
+
+/* ---------- Application menu layout ---------- */
+
+#appMenu-popup panelview,
+#report-broken-site-popup-mainView[mainview],
+#PanelUI-fxa {
+  width: 25em !important;
+}
+
+#appMenu-fxa-status2:not([fxastatus]) {
+  margin-inline: 8px !important;
+  padding: 0 0 2px !important;
+}
+
+#appMenu-fxa-text {
+  color: #ffffff !important;
+  font-weight: 400 !important;
+  padding-inline: 8px !important;
+  white-space: nowrap !important;
+}
+
+/* ---------- Account row / Sign In button ---------- */
+
+#appMenu-fxa-status2:not([fxastatus]) > #appMenu-fxa-label2 {
+  background-color: transparent !important;
+  border: 1px solid var(--uc-pixel-outline) !important;
+  border-radius: 0px !important;
+  color: #ffffff !important;
+  font-family: var(--uc-pixel-font) !important;
+  font-weight: 400 !important;
+  padding: 5px 12px !important;
+}
+
+#appMenu-fxa-status2:not([fxastatus]) > #appMenu-fxa-label2:hover {
+  background-color: var(--uc-pixel-hover) !important;
+  color: #ffffff !important;
+}
+
+/* ---------- Zoom / fullscreen controls ---------- */
+
+#appMenu-zoomReduce-button2 > .toolbarbutton-icon,
+#appMenu-zoomEnlarge-button2 > .toolbarbutton-icon {
+  border-radius: 0px !important;
+}
+
+#appMenu-fullscreen-button2 > .toolbarbutton-icon {
+  border-radius: 0px !important;
+}
+
+#appMenu-zoomReset-button2 > .toolbarbutton-text {
+  border-radius: 0px !important;
+}
+
+/* ---------- Banners, badges, radios, checkboxes, focus ---------- */
+
+.panel-banner-item {
+  background-color: var(--uc-pixel-bg-raised) !important;
+  border: 1px solid var(--uc-pixel-line) !important;
+  border-radius: 0px !important;
+  color: #ffffff !important;
+}
+
+.panel-banner-item:hover {
+  background-color: var(--uc-pixel-hover) !important;
+}
+
+.toolbarbutton-badge,
+moz-badge {
+  border: 1px solid #ffffff !important;
+  border-radius: 0px !important;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  font-family: var(--uc-pixel-font) !important;
+  padding: 0 4px !important;
+}
+
+panel .subviewradio > .radio-check {
+  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+  border-radius: 0px !important;
+  background-color: transparent !important;
+}
+
+panel .subviewradio > .radio-check[selected] {
+  background-color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+panel input[type="checkbox"] {
+  appearance: none !important;
+  width: 14px !important;
+  height: 14px !important;
+  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+  border-radius: 0px !important;
+  background-color: transparent !important;
+}
+
+panel input[type="checkbox"]:checked {
+  background-color: #ffffff !important;
+  box-shadow: inset 0 0 0 2px var(--uc-pixel-bg) !important;
+}
+
+panel :focus-visible,
+menupopup :focus-visible {
+  outline: 1px solid #ffffff !important;
+  outline-offset: -2px !important;
+}

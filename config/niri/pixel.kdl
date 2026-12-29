@@ -1,0 +1,128 @@
+// Pixel look. Included last so it wins over the files DMS generates.
+layout {
+    background-color "transparent"
+    gaps 0
+
+    focus-ring {
+        off
+    }
+
+    border {
+        on
+        width 4
+        active-color "#ffffff"
+        inactive-color "#4d4d4d"
+        urgent-color "#bdbdbd"
+    }
+
+    shadow {
+        on
+        softness 0
+        spread 0
+        offset x=3 y=3
+        color "#000000cc"
+        inactive-color "#00000099"
+    }
+
+    tab-indicator {
+        width 6
+        gap 4
+        corner-radius 0
+        active-color "#ffffff"
+        inactive-color "#4d4d4d"
+    }
+
+    insert-hint {
+        color "#ffffff66"
+    }
+}
+
+// The starfield and cards live behind all workspaces and stay put in the overview.
+layer-rule {
+    match namespace="^math-backdrop$"
+    place-within-backdrop true
+}
+
+// The normal wallpaper would otherwise cover them.
+layer-rule {
+    match namespace="^quickshell$"
+    match namespace="^dms:blurwallpaper$"
+    opacity 0.0
+}
+
+window-rule {
+    geometry-corner-radius 0
+    clip-to-geometry true
+}
+
+binds {
+    Mod+E hotkey-overlay-title="Even Out Windows" { spawn "pkill" "-USR1" "-f" "^python3 .*/rice/even-columns.py"; }
+    Mod+Alt+S hotkey-overlay-title="ASCII Screensaver" { spawn "dms" "qs" "-p" "@RICE@/ui/MathIntro/screensaver.qml" "ipc" "call" "screensaver" "activate"; }
+}
+
+recent-windows {
+    highlight {
+        active-color "#ffffff"
+        urgent-color "#bdbdbd"
+        corner-radius 0
+    }
+}
+
+overview {
+    zoom 0.5
+    backdrop-color "#000000"
+
+    workspace-shadow {
+        off
+    }
+}
+
+animations {
+    // Windows assemble from big blocks and crumble back into them.
+    window-open {
+        duration-ms 320
+        curve "linear"
+        custom-shader r"
+            float rnd(vec2 p) {
+                return fract(sin(dot(p, vec2(12.9898, 78.233)) + niri_random_seed * 7.0) * 43758.5453);
+            }
+            vec4 open_color(vec3 coords_geo, vec3 size_geo) {
+                if (coords_geo.x < 0.0 || coords_geo.x > 1.0 || coords_geo.y < 0.0 || coords_geo.y > 1.0)
+                    return vec4(0.0);
+                float p = niri_clamped_progress;
+                vec2 at = coords_geo.xy * size_geo.xy;
+                float block = p < 0.3 ? 32.0 : (p < 0.55 ? 16.0 : (p < 0.8 ? 8.0 : 1.0));
+                if (rnd(floor(at / 32.0)) > p * 1.6)
+                    return vec4(0.0);
+                vec2 q = (floor(at / block) + 0.5) * block / size_geo.xy;
+                vec3 tex = niri_geo_to_tex * vec3(min(q, vec2(0.999)), 1.0);
+                return texture2D(niri_tex, tex.st);
+            }
+        "
+    }
+
+    window-close {
+        duration-ms 320
+        curve "linear"
+        custom-shader r"
+            float rnd(vec2 p) {
+                return fract(sin(dot(p, vec2(12.9898, 78.233)) + niri_random_seed * 7.0) * 43758.5453);
+            }
+            vec4 close_color(vec3 coords_geo, vec3 size_geo) {
+                if (coords_geo.x < 0.0 || coords_geo.x > 1.0)
+                    return vec4(0.0);
+                float p = niri_clamped_progress;
+                vec2 at = coords_geo.xy * size_geo.xy;
+                vec2 cell = floor(at / 24.0);
+                float fall = floor(p * p * (0.4 + rnd(vec2(cell.x, 3.0))) * 12.0) * 24.0;
+                vec2 from = at - vec2(0.0, fall);
+                if (from.y < 0.0 || from.y > size_geo.y || rnd(floor(from / 24.0)) < p * 1.15)
+                    return vec4(0.0);
+                float block = p < 0.25 ? 6.0 : 12.0;
+                vec2 q = (floor(from / block) + 0.5) * block / size_geo.xy;
+                vec3 tex = niri_geo_to_tex * vec3(min(q, vec2(0.999)), 1.0);
+                return texture2D(niri_tex, tex.st);
+            }
+        "
+    }
+}

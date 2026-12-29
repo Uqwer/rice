@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.orig
+*.bak
+*.log
+.env*
+backup/
+build/
+*.ics
+*.csv
+studo-ical-url
+info.json

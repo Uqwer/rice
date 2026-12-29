@@ -1,0 +1,9 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "linuxWallpaperEngine": {
+      "repo": "https://github.com/sgtaziz/dms-wallpaperengine",
+      "commit": "6b721d80f84a685ca52a577be557c7e6d137437f"
+    }
+  }
+}

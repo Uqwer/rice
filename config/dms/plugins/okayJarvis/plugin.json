@@ -1,0 +1,6 @@
+{
+  "id":"okayJarvis","name":"Okay Jarvis","version":"1.0.0",
+  "description":"Enable or disable voice activation in OpenCode",
+  "author":"Local","type":"widget","capabilities":["dankbar-widget"],
+  "component":"./Jarvis.qml","icon":"mic"
+}

@@ -1,0 +1,22 @@
+{
+  "linuxWallpaperEngine": {
+    "enabled": true,
+    "namedPlaylists": {
+      "Default": []
+    },
+    "monitorScenes": {
+      "DP-3": "3846290443",
+      "*": "3844996083"
+    },
+    "activeType": "scene",
+    "outputSettings": {
+      "DP-3": {
+        "hwdec": "auto",
+        "scaling": "stretch"
+      }
+    }
+  },
+  "okayJarvis": {
+    "enabled": true
+  }
+}
