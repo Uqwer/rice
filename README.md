@@ -1,11 +1,29 @@
 # Pixel math rice
 
-![Monochrome math background](firefox/chrome/math-page.png)
+![Desktop with draggable German math questions and answers over a monochrome landscape](screenshots/desktop.png)
 
 A monochrome desktop for [niri](https://github.com/Uqwer/niri) 26.04 and
 DankMaterialShell 2.2.1. Windows assemble from blocks and crumble as they close.
 The desktop doubles as a theorem matching game. **Mod+E** evens out window
 columns and **Mod+Alt+S** starts the ASCII screensaver.
+
+## Screenshots
+
+These are isolated captures of the desktop and login components. Click any
+image for the full 1920 × 1080 view.
+
+| Fourier series on the desktop | Fourier screensaver |
+| --- | --- |
+| [![Square waves forming behind the math cards](screenshots/waves.png)](screenshots/waves.png) | [![Fourier contours tracing the Glegle drawing](screenshots/saver.png)](screenshots/saver.png) |
+| **Login background** | **Lock screen background** |
+| [![Theorem and proof cards framing the login area](screenshots/field.png)](screenshots/field.png) | [![Rotating torus drawn with ASCII characters](screenshots/lock.png)](screenshots/lock.png) |
+
+<details>
+<summary>Firefox new tab artwork</summary>
+
+![Monochrome math background](firefox/chrome/math-page.png)
+
+</details>
 
 ## Try it
 
